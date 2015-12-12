@@ -1,2 +1,2 @@
 
-[[techsuppdiva.github.io/images/Spark1.2/cheatsheet.001.jpg]]
+Welcome to the wiki! It's empty for now...but not for long!
